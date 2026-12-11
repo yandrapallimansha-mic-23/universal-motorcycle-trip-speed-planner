@@ -1,0 +1,36 @@
+:root {
+  font-family: 'Manrope', 'Trebuchet MS', sans-serif;
+  --sans: 'Manrope', 'Trebuchet MS', sans-serif;
+  --mono: 'DM Mono', Consolas, monospace;
+  --navy-main: #071b49;
+  --navy-secondary: #0b2860;
+  --card-blue: #102d5c;
+  --accent-cyan: #22c7f2;
+  --button-cyan: #16b9e8;
+  --text-primary: #ffffff;
+  --text-secondary: #a9c5e8;
+  --forest: var(--accent-cyan);
+  --charcoal: var(--text-primary);
+  --white: var(--navy-main);
+  --surface: var(--navy-secondary);
+  --soft-green: var(--card-blue);
+  --line: #274578;
+  --muted: var(--text-secondary);
+  --green-hover: #1098c3;
+  --danger: #ff8a91;
+  color-scheme: dark;
+  color: var(--text-primary);
+  background: var(--navy-main);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { min-height: 100vh; margin: 0; letter-spacing: 0; }
+button, input, select { font: inherit; }
+button, a, input, select { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #22c7f2a0; outline-offset: 3px; }
+#root { width: 100%; min-height: 100vh; }

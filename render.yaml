@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: universal-motorcycle-trip-speed-planner-api
+    runtime: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: gunicorn backend.app:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DATABASE
+        value: motorcycle_trip_planner
+      - key: ADMIN_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: MAX_RECOMMENDED_SPEED_KMH
+        value: "80"
+      - key: MONGODB_SERVER_SELECTION_TIMEOUT_MS
+        value: "10000"
+
+  - type: web
+    name: universal-motorcycle-trip-speed-planner-web
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://universal-motorcycle-trip-speed-planner-api.onrender.com/api

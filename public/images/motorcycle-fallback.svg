@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="title">
+  <title id="title">Motorcycle image unavailable</title>
+  <rect width="900" height="440" fill="#e6eeea"/>
+  <path d="M0 334h900v106H0z" fill="#d5e0da"/>
+  <path d="M50 367h800" stroke="#b6c6bd" stroke-width="3" stroke-dasharray="18 16"/>
+  <g fill="none" stroke="#40554b" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="274" cy="314" r="60" stroke-width="14"/>
+    <circle cx="644" cy="314" r="60" stroke-width="14"/>
+    <path d="m274 314 102-115 79 115H274l-37-107h109l30-45h103l41 36 58 16 66 100M374 199l64-3m127-37 33 12m-146-12h63m-97 100-31 60m145-60 31 60m-205-168 19-30h85" stroke-width="17"/>
+    <path d="M493 153l38-31 59 3m-6 28 37-8 16 20" stroke-width="14"/>
+  </g>
+  <path d="M415 174h88l31 47H384z" fill="#16835f"/>
+  <text x="450" y="410" fill="#61766a" font-family="Arial,sans-serif" font-size="16" letter-spacing="3" text-anchor="middle">MOTORCYCLE IMAGE NOT AVAILABLE</text>
+</svg>
